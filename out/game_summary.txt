@@ -1,23 +1,23 @@
 ========== THE LAST TRAIN ==========
-Result: INCOMPLETE (player quit)
-Final Score: 0
-Remaining Energy: 100
-Remaining Time: 50
+Result: VICTORY
+Final Score: 480
+Remaining Energy: 12
+Remaining Time: 3
 
 OBJECTIVES:
-[ ] Collect Master Key
-[ ] Find Clue 4
-[ ] Find Clue 2
-[ ] Find Clue 7
-[ ] Unlock Cabinet
-[ ] Collect Train Key
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[X] Find Clue 7
+[X] Unlock Cabinet
+[X] Collect Train Key
 [ ] Collect Fuse
 [ ] Install Fuse
 [ ] Collect Lift Pass
 [ ] Activate Lift 2
-[ ] Rescue Passenger
-[ ] Collect Cat Carrier
-[ ] Secure Cat
-[ ] Prepare Train
+[X] Rescue Passenger
+[X] Collect Cat Carrier
+[X] Secure Cat
+[X] Prepare Train
 
-Session audit: 0 of 14 objectives completed.
+Session audit: 10 of 14 objectives completed.
